@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.eml -text
+*.png binary
+*.zip binary
+*.icns binary
+*.ico binary

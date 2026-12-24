@@ -1,0 +1,66 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (C) 2026 Waseem Anjum */
+:root {
+  color-scheme: light;
+  --ground: #d9e2e8;
+  --panel: #e8eef2;
+  --sheet: #fcfbf7;
+  --raised: #ffffff;
+  --ink: #1b2838;
+  --muted: #47566a;
+  --faint: #536174;
+  --line: #c6d1d9;
+  --strong: #8d9eac;
+  --hover: #1b28380f;
+  --press: #1b28381c;
+  --blue: #1f4e9e;
+  --blue-hover: #183f82;
+  --on-blue: #ffffff;
+  --blue-soft: #d4e1f4;
+  --red: #b92d27;
+  --red-soft: #f7dedb;
+  --twine: #96682f;
+  --twine-soft: #f0e3cd;
+  --stripe-red: #c8352e;
+  --stripe-blue: #1f4e9e;
+  --envelope: #fdfcf9;
+  --envelope-edge: #9fb0bd;
+  --envelope-dim: #ccd7de;
+  --board: #bfa787;
+  --board-edge: #9c8260;
+  --mark: #ffe08a;
+  --shadow: 0 1px 2px #1b283826, 0 10px 28px #1b283833;
+  --scrim: #1b283866;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #1b1715;
+  --panel: #241f1b;
+  --sheet: #2d2722;
+  --raised: #38312b;
+  --ink: #efe6da;
+  --muted: #c0b2a1;
+  --faint: #ae9f8c;
+  --line: #423a32;
+  --strong: #76685a;
+  --hover: #efe6da12;
+  --press: #efe6da22;
+  --blue: #9dbdf2;
+  --blue-hover: #b5cdf6;
+  --on-blue: #17202e;
+  --blue-soft: #35425a;
+  --red: #f2938a;
+  --red-soft: #51302b;
+  --twine: #d0a265;
+  --twine-soft: #453723;
+  --stripe-red: #d1564d;
+  --stripe-blue: #5d87cc;
+  --envelope: #d9cfc0;
+  --envelope-edge: #6e6153;
+  --envelope-dim: #4a4138;
+  --board: #5a4632;
+  --board-edge: #3b2d20;
+  --mark: #8a6a1e;
+  --shadow: 0 1px 2px #00000080, 0 12px 32px #00000099;
+  --scrim: #0d0a08a6;
+}
