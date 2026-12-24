@@ -337,7 +337,7 @@ fn folders_of_files_and_moved_archives() {
     let to = room.0.join("moved");
     a.source().close();
     std::fs::rename(&dir, &to).unwrap();
-    assert!(app.library().unwrap().archives[0].info.missing);
+    assert!(app.library().unwrap().archives[0].missing);
     let i = Item { archive: id, id: 1 };
     assert!(app.letter(i, &[]).is_err());
     app.relocate(id, &to).unwrap();
